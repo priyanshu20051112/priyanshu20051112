@@ -1,27 +1,115 @@
-# 💫 About Me:
-i'm currently a student at A.P shah institute of technology,looking to coloborate on flask backend<br>can seek help with frontend,currently learning ai 
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · priyanshu20051112</sub></p>
+<h1>priyanshu upadhyay</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@priyanshuu_011) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/@priyanshu-up) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyanshuu839@gmail.com) 
+<p><a href="https://github.com/priyanshu20051112">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/214868594?u=3f45b55e52a0ddf1cb337a2deb6ce008ba086248&amp;v=4" width="180" alt="priyanshu upadhyay GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=priyanshu20051112&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=priyanshu20051112&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu20051112&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<h2>What teams can evaluate quickly</h2>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=priyanshu20051112&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Python · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>14 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>99 contributions · 33 active days</p></td>
+</tr>
+</table>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=priyanshu20051112&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<h2>Proof at a glance</h2>
 
----
-[![](https://visitcount.itsvg.in/api?id=priyanshu20051112&icon=0&color=0)](https://visitcount.itsvg.in)
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>14</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>99</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=priyanshu20051112"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=priyanshu20051112&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214868594%3Fu%3D3f45b55e52a0ddf1cb337a2deb6ce008ba086248%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=priyanshu20051112&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214868594%3Fu%3D3f45b55e52a0ddf1cb337a2deb6ce008ba086248%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="priyanshu upadhyay GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=priyanshu20051112&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214868594%3Fu%3D3f45b55e52a0ddf1cb337a2deb6ce008ba086248%26v%3D4&repos=priyanshu20051112%2FFleetflow%2Cpriyanshu20051112%2FLMS%2Cpriyanshu20051112%2FCrisp%2Cpriyanshu20051112%2FRag&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=priyanshu20051112&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214868594%3Fu%3D3f45b55e52a0ddf1cb337a2deb6ce008ba086248%26v%3D4&repos=priyanshu20051112%2FFleetflow%2Cpriyanshu20051112%2FLMS%2Cpriyanshu20051112%2FCrisp%2Cpriyanshu20051112%2FRag&v=recruiter-projects-1&mode=dark" width="100%" alt="priyanshu upadhyay selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/priyanshu20051112/Fleetflow">Fleetflow</a></h3>
+<p>A selected public project.</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/priyanshu20051112/Fleetflow">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/priyanshu20051112/LMS">LMS</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/priyanshu20051112/Crisp">Crisp</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/priyanshu20051112/Rag">Rag</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=priyanshu20051112&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214868594%3Fu%3D3f45b55e52a0ddf1cb337a2deb6ce008ba086248%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=priyanshu20051112&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214868594%3Fu%3D3f45b55e52a0ddf1cb337a2deb6ce008ba086248%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="priyanshu upadhyay technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>40% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>18% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>16% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>12% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>8% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=priyanshu20051112&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214868594%3Fu%3D3f45b55e52a0ddf1cb337a2deb6ce008ba086248%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=priyanshu20051112&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F214868594%3Fu%3D3f45b55e52a0ddf1cb337a2deb6ce008ba086248%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="priyanshu upadhyay contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/priyanshu20051112">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>priyanshu upadhyay · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=priyanshu20051112">GitSkins</a></sub></p>
